@@ -1,4 +1,4 @@
-# SCT_DS_1
+# Power BI Dashboard
 
 **Power BI Internship Project**  
 This repository contains the Power BI report and related data used for data analysis and visualization as part of the internship project at SkillCraft Technology (SCT).
